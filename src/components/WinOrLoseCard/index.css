@@ -1,0 +1,41 @@
+/* Write your code here. */
+.win-lose-container {
+  background-color: #ffffff33;
+  height: 50vh;
+  width: 50vw;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border-radius: 20px;
+}
+.head-para {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.head {
+  color: white;
+  padding-bottom: 20px;
+  font-size: 40px;
+}
+.score {
+  color: #6a59ff;
+  font-size: 20px;
+  font-weight: bold;
+}
+.win-lose-image {
+  height: 40vh;
+  width: 20vw;
+}
+.play-again-button {
+  color: black;
+  background-color: yellow;
+  border: none;
+  border-radius: 10px;
+  height: 60px;
+  width: 200px;
+  font-size: 20px;
+  font-weight: bold;
+}

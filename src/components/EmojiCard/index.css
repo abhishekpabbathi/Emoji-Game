@@ -1,0 +1,25 @@
+/*  EmokiCard* Write your code here. */
+.card-container {
+  list-style-type: none;
+}
+.each-image-container {
+  height: 160px;
+  width: 160px;
+  border-radius: 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.each-image {
+  height: 100px;
+  width: 100px;
+  border: none;
+  background-color: transparent;
+}
+.button {
+  background-color: #ffffff33;
+  border-radius: 10px;
+  border: 0px #ffffff33;
+  padding: 20px;
+}

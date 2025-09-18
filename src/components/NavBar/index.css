@@ -1,0 +1,37 @@
+/* NavBar Write your code here. */
+
+.emoji-logo {
+  height: 40px;
+  width: 40px;
+  margin-top: 20px;
+}
+.logo-Title-container {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  margin-top: 20px;
+}
+.logo-heading {
+  color: white;
+  font-size: 30px;
+  margin-top: 20px;
+}
+/* hiden */
+.sore-topScore-container {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  color: white;
+  font-size: 30px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+.top-section-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 100px;
+  padding-right: 100px;
+}

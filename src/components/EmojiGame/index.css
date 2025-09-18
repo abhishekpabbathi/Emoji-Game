@@ -1,0 +1,24 @@
+/* EmojiCard Write your code here. */
+* {
+  margin: 0px;
+}
+.bg-container {
+  height: 100vh;
+  width: 100vw;
+  padding: 10px;
+  background: linear-gradient(to right, #9796f0, #fbc7d4);
+  gap: 20px;
+}
+.ul-emojisList {
+  display: grid;
+  grid-template-columns: repeat(4, 0.1fr);
+  gap: 10px;
+}
+.images-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 70px;
+}
+.ifWin {
+}
